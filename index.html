@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Phetho Rataba — Portfolio</title>
+  <link rel="icon" type="image/png" href="Image/favicon.png"/>
+  <link rel="stylesheet" href="Stylesheet/stylesheet.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+ 
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+ 
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+ 
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">PR<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#certifications" class="nav-link">Certs</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#certifications" class="mobile-link">Certs</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+ 
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up" style="animation-delay:0.1s">
+        <span class="tag-dot"></span> Available for Internships & Junior Roles
+      </div>
+      <h1 class="hero-name reveal-up" style="animation-delay:0.25s">
+        Phetho<br/><span class="name-accent">Rataba</span>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="animation-delay:0.4s">
+        Data Science · Machine Learning · Software Development
+      </p>
+      <p class="hero-desc reveal-up" style="animation-delay:0.55s">
+        Third-year CS student at Nelson Mandela University building end-to-end ML pipelines and crafting creative digital experiences. <br/>I bring <em>technical precision</em> and <em>visual thinking</em> to every project.
+      </p>
+      <div class="hero-cta reveal-up" style="animation-delay:0.7s">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get in Touch</a>
+      </div>
+      <div class="hero-socials reveal-up" style="animation-delay:0.85s">
+        <a href="https://linkedin.com/in/phethorataba" target="_blank" class="social-link">LinkedIn</a>
+        <span class="social-sep">/</span>
+        <a href="https://github.com/phethorataba" target="_blank" class="social-link">GitHub</a>
+        <span class="social-sep">/</span>
+        <a href="mailto:phethorataba44@gmail.com" class="social-link">Email</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right" style="animation-delay:0.4s">
+      <div class="avatar-frame">
+        <div class="avatar-inner">
+          <div class="avatar-initials">PR</div>
+        </div>
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-badge">
+          <span>CS</span>
+          <span>Year 3</span>
+        </div>
+      </div>
+      <div class="floating-card card-1 float-anim">
+        <span class="card-icon">🧠</span>
+        <span class="card-text">ML Pipelines</span>
+      </div>
+      <div class="floating-card card-2 float-anim-2">
+        <span class="card-icon">📊</span>
+        <span class="card-text">Data Science</span>
+      </div>
+      <div class="floating-card card-3 float-anim-3">
+        <span class="card-icon">⚡</span>
+        <span class="card-text">132+ hrs Training</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section id="about">
+    <div class="section-label">01 — About Me</div>
+    <div class="about-grid">
+      <div class="about-text scroll-reveal">
+        <h2 class="section-title">Building the future,<br/><span class="accent">one model at a time.</span></h2>
+        <p>
+          I'm a third-year Computer Science student at Nelson Mandela University with a passion for turning raw data into meaningful decisions. My journey spans machine learning, full-stack development, and creative visual storytelling.
+        </p>
+        <p>
+          Beyond the code, I've spent <strong>8 years</strong> as a volunteer photographer and video editor — sharpening my eye for detail and design that makes me a rare hybrid: a developer who truly understands aesthetics.
+        </p>
+        <p>
+          I completed over <strong>132 hours</strong> of self-directed technical training across Java, Algorithms, AI/ML, and Cloud AI — because I believe learning never stops.
+        </p>
+        <div class="about-goals">
+          <h3>Career Goals</h3>
+          <p>Seeking a <span class="highlight">Junior Developer</span>, <span class="highlight">Data Science Intern</span>, or <span class="highlight">Junior Data Analyst</span> role where I can apply my ML and software skills to solve real-world problems at scale.</p>
+        </div>
+      </div>
+      <div class="about-stats scroll-reveal">
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="132">0</div>
+          <div class="stat-label">Hours of Training</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="8">0</div>
+          <div class="stat-label">Years Volunteering</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="5">0</div>
+          <div class="stat-label">Major Projects</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number counter" data-target="6">0</div>
+          <div class="stat-label">Certifications</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-info">
+            <div class="edu-degree">BCom Computer Science & Information Systems</div>
+            <div class="edu-school">Nelson Mandela University</div>
+            <div class="edu-year">2024 – Present · 3rd Year</div>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <div class="ach-icon">🏆</div>
+          <div class="ach-text">Top 10% in Data Structures coursework at NMU</div>
+        </div>
+        <div class="achievement-card">
+          <div class="ach-icon">🚀</div>
+          <div class="ach-text">NMU Hackathon 2025 Participant</div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════ SKILLS ═══════════════════════════ -->
+  <section id="skills">
+    <div class="section-label">02 — Technical Skills</div>
+    <h2 class="section-title scroll-reveal">My Toolkit</h2>
+    <div class="skills-grid scroll-reveal">
+ 
+      <div class="skill-group">
+        <h3 class="skill-group-title"><span class="sg-icon">💻</span> Languages</h3>
+        <div class="skill-pills">
+          <span class="pill">Java</span>
+          <span class="pill">Python</span>
+          <span class="pill">C#</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h3 class="skill-group-title"><span class="sg-icon">📊</span> Data Science & ML</h3>
+        <div class="skill-pills">
+          <span class="pill active">scikit-learn</span>
+          <span class="pill active">pandas</span>
+          <span class="pill active">NumPy</span>
+          <span class="pill active">Matplotlib</span>
+          <span class="pill active">Jupyter Notebook</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h3 class="skill-group-title"><span class="sg-icon">🗄️</span> Databases</h3>
+        <div class="skill-pills">
+          <span class="pill">MySQL</span>
+          <span class="pill">SQL</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h3 class="skill-group-title"><span class="sg-icon">🛠️</span> Dev Tools</h3>
+        <div class="skill-pills">
+          <span class="pill">Git</span>
+          <span class="pill">GitHub</span>
+          <span class="pill">IntelliJ IDEA</span>
+          <span class="pill">VS Code</span>
+          <span class="pill">Visual Studio 2022</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h3 class="skill-group-title"><span class="sg-icon">🧠</span> Core Concepts</h3>
+        <div class="skill-pills">
+          <span class="pill">OOP</span>
+          <span class="pill">Data Structures</span>
+          <span class="pill">Algorithms</span>
+          <span class="pill">ML Classification</span>
+          <span class="pill">ML Regression</span>
+          <span class="pill">REST API Basics</span>
+        </div>
+      </div>
+ 
+      <div class="skill-group">
+        <h3 class="skill-group-title"><span class="sg-icon">🤝</span> Soft Skills</h3>
+        <div class="skill-pills">
+          <span class="pill soft">Problem Solving</span>
+          <span class="pill soft">Team Collaboration</span>
+          <span class="pill soft">Communication</span>
+          <span class="pill soft">Self-directed Learning</span>
+        </div>
+      </div>
+ 
+    </div>
+ 
+    <!-- Proficiency bars -->
+    <div class="proficiency-section scroll-reveal">
+      <h3 class="prof-title">Proficiency Overview</h3>
+      <div class="prof-bars">
+        <div class="prof-bar-item">
+          <div class="prof-label"><span>Python</span><span class="prof-pct">88%</span></div>
+          <div class="prof-track"><div class="prof-fill" data-width="88"></div></div>
+        </div>
+        <div class="prof-bar-item">
+          <div class="prof-label"><span>Java</span><span class="prof-pct">82%</span></div>
+          <div class="prof-track"><div class="prof-fill" data-width="82"></div></div>
+        </div>
+        <div class="prof-bar-item">
+          <div class="prof-label"><span>Machine Learning</span><span class="prof-pct">80%</span></div>
+          <div class="prof-track"><div class="prof-fill" data-width="80"></div></div>
+        </div>
+        <div class="prof-bar-item">
+          <div class="prof-label"><span>JavaScript / HTML / CSS</span><span class="prof-pct">72%</span></div>
+          <div class="prof-track"><div class="prof-fill" data-width="72"></div></div>
+        </div>
+        <div class="prof-bar-item">
+          <div class="prof-label"><span>C#</span><span class="prof-pct">65%</span></div>
+          <div class="prof-track"><div class="prof-fill" data-width="65"></div></div>
+        </div>
+        <div class="prof-bar-item">
+          <div class="prof-label"><span>SQL / MySQL</span><span class="prof-pct">70%</span></div>
+          <div class="prof-track"><div class="prof-fill" data-width="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+  <section id="projects">
+    <div class="section-label">03 — Projects</div>
+    <h2 class="section-title scroll-reveal">What I've Built</h2>
+    <div class="projects-grid">
+ 
+      <div class="project-card scroll-reveal" style="animation-delay:0s">
+        <div class="project-header">
+          <div class="project-num">01</div>
+          <div class="project-type">ML · Classification</div>
+        </div>
+        <h3 class="project-title">Heart Disease Classification</h3>
+        <p class="project-desc">End-to-end ML pipeline classifying patient heart disease risk. Implemented and compared Logistic Regression, K-Nearest Neighbours, and Random Forest — selected best model using precision, recall, and F1-score.</p>
+        <div class="project-tech">
+          <span>Python</span><span>scikit-learn</span><span>pandas</span><span>NumPy</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ Feature Engineering & EDA</div>
+          <div class="ph-item">✓ Cross-validation & overfitting reduction</div>
+          <div class="ph-item">✓ Multi-model comparison</div>
+        </div>
+        <a href="https://github.com/PhethoRataba/end-to-end-heart-diseasesclassification" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+ 
+      <div class="project-card scroll-reveal" style="animation-delay:0.1s">
+        <div class="project-header">
+          <div class="project-num">02</div>
+          <div class="project-type">ML · Regression</div>
+        </div>
+        <h3 class="project-title">Bulldozer Price Prediction</h3>
+        <p class="project-desc">Predicted heavy machinery auction sale prices using Random Forest regression on time-series data. Processed 400k+ rows with datetime feature parsing, missing value imputation, and categorical encoding.</p>
+        <div class="project-tech">
+          <span>Python</span><span>scikit-learn</span><span>Random Forest</span><span>pandas</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ 400k+ rows processed</div>
+          <div class="ph-item">✓ RMSLE optimised via RandomizedSearchCV</div>
+          <div class="ph-item">✓ Time-series feature engineering</div>
+        </div>
+        <a href="https://github.com/PhethoRataba/End-to-End-Bulldozerpriceregression" target="_blank" class="project-link">View on GitHub →</a>
+      </div>
+ 
+      <div class="project-card scroll-reveal" style="animation-delay:0.2s">
+        <div class="project-header">
+          <div class="project-num">03</div>
+          <div class="project-type">Desktop App · Java</div>
+        </div>
+        <h3 class="project-title">Sudoku Game</h3>
+        <p class="project-desc">Fully playable Sudoku game built with a clean Java Swing GUI from scratch. Implemented a backtracking algorithm for real-time puzzle validation and auto-solve with file-based save/load functionality.</p>
+        <div class="project-tech">
+          <span>Java</span><span>Swing GUI</span><span>Backtracking Algorithm</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ Real-time puzzle validation</div>
+          <div class="ph-item">✓ Auto-solve with backtracking</div>
+          <div class="ph-item">✓ Persistent game state (save/load)</div>
+        </div>
+        <span class="project-link no-link">Personal Project</span>
+      </div>
+ 
+      <div class="project-card project-card--volunteer scroll-reveal" style="animation-delay:0.3s">
+        <div class="project-header">
+          <div class="project-num">04</div>
+          <div class="project-type">Creative · 8 Years</div>
+        </div>
+        <h3 class="project-title">Photography & Video Editing</h3>
+        <p class="project-desc">8 years of volunteer photography and video editing for church events and media. Delivered consistent visual storytelling under real-world conditions — collaborating with leadership teams for weekly and special events.</p>
+        <div class="project-tech">
+          <span>Photography</span><span>Video Editing</span><span>Visual Storytelling</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ 8 years of reliable delivery</div>
+          <div class="ph-item">✓ Event photography & media</div>
+          <div class="ph-item">✓ Creative direction & editing</div>
+        </div>
+        <span class="project-link no-link">Volunteer Work</span>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════ CERTIFICATIONS ═══════════════════════════ -->
+  <section id="certifications">
+    <div class="section-label">04 — Certifications</div>
+    <h2 class="section-title scroll-reveal">Credentials & Learning</h2>
+    <div class="certs-grid scroll-reveal">
+ 
+      <div class="cert-card">
+        <div class="cert-badge">✦</div>
+        <div class="cert-info">
+          <h4>Machine Learning in Production</h4>
+          <p>DeepLearning.AI / Coursera</p>
+          <span class="cert-date">May 2026</span>
+        </div>
+        <a href="https://coursera.org/verify/75URYAJ4NYVW" target="_blank" class="cert-verify">Verify ↗</a>
+      </div>
+ 
+      <div class="cert-card">
+        <div class="cert-badge">✦</div>
+        <div class="cert-info">
+          <h4>AWS AI Practitioner Challenge</h4>
+          <p>Udacity · 13 hrs</p>
+          <span class="cert-date">May 2026</span>
+        </div>
+      </div>
+ 
+      <div class="cert-card">
+        <div class="cert-badge">✦</div>
+        <div class="cert-info">
+          <h4>Complete A.I. & Machine Learning, Data Science Bootcamp</h4>
+          <p>Zero To Mastery / Udemy · 44 hrs</p>
+          <span class="cert-date">Apr 2026</span>
+        </div>
+      </div>
+ 
+      <div class="cert-card">
+        <div class="cert-badge">✦</div>
+        <div class="cert-info">
+          <h4>Learn Java Programming – Beginner to Master</h4>
+          <p>Udemy · 61.5 hrs</p>
+          <span class="cert-date">Mar 2026</span>
+        </div>
+      </div>
+ 
+      <div class="cert-card">
+        <div class="cert-badge">✦</div>
+        <div class="cert-info">
+          <h4>Practical Data Structures & Algorithms in Java</h4>
+          <p>Udemy · 13.5 hrs</p>
+          <span class="cert-date">Aug 2025</span>
+        </div>
+      </div>
+ 
+      <div class="cert-card">
+        <div class="cert-badge">✦</div>
+        <div class="cert-info">
+          <h4>Java Programming</h4>
+          <p>Coursera</p>
+          <span class="cert-date">Completed</span>
+        </div>
+      </div>
+ 
+    </div>
+    <div class="training-banner scroll-reveal">
+      <span class="tb-num">132+</span>
+      <span class="tb-text">Hours of self-directed technical training across Java, Algorithms, AI/ML, and Cloud AI</span>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact">
+    <div class="section-label">05 — Contact</div>
+    <div class="contact-grid">
+      <div class="contact-left scroll-reveal">
+        <h2 class="section-title">Let's work<br/><span class="accent">together.</span></h2>
+        <p>I'm actively looking for internships, junior developer roles, and data science opportunities. If you think I'd be a good fit for your team, I'd love to hear from you.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="ci-icon">✉</span>
+            <a href="mailto:phethorataba44@gmail.com">phethorataba44@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <span>Nelson Mandela Bay, Eastern Cape, ZA</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">💼</span>
+            <a href="http://www.linkedin.com/in/phetho-rataba-4a51b2356" target="_blank">linkedin.com/in/phethorataba</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🐙</span>
+            <a href="https://github.com/phethorataba" target="_blank">github.com/phethorataba</a>
+          </div>
+        </div>
+        <div class="languages-section">
+          <h4>Languages</h4>
+          <div class="lang-chips">
+            <span class="lang-chip">🇬🇧 English (Professional)</span>
+            <span class="lang-chip">Tshivenda (Home)</span>
+            <span class="lang-chip">Sepedi (Additional)</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right scroll-reveal">
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name <span class="req">*</span></label>
+              <input type="text" id="fname" name="fname" placeholder="Your first name" required/>
+              <span class="error-msg" id="fname-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name <span class="req">*</span></label>
+              <input type="text" id="lname" name="lname" placeholder="Your last name" required/>
+              <span class="error-msg" id="lname-error"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+            <span class="error-msg" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject <span class="req">*</span></label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a topic…</option>
+              <option value="internship">Internship Opportunity</option>
+              <option value="junior-dev">Junior Developer Role</option>
+              <option value="data-science">Data Science Role</option>
+              <option value="collaboration">Project Collaboration</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="error-msg" id="subject-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity…" required></textarea>
+            <span class="error-msg" id="message-error"></span>
+          </div>
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="attach-cv" name="attach-cv"/>
+              <span class="checkbox-custom"></span>
+              I'd like to request Phetho's CV
+            </label>
+          </div>
+          <div class="form-group radio-group">
+            <label class="radio-group-label">Preferred contact method:</label>
+            <label class="radio-label"><input type="radio" name="contact-pref" value="email" checked/><span class="radio-custom"></span> Email</label>
+            <label class="radio-label"><input type="radio" name="contact-pref" value="linkedin"/><span class="radio-custom"></span> LinkedIn</label>
+          </div>
+          <button type="submit" class="btn-submit" id="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <div class="form-success" id="form-success">
+            <span>✓</span> Message received! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">PR<span class="dot">.</span></div>
+      <p class="footer-copy">© 2026 Phetho Rataba. Built with passion & precision.</p>
+      <a href="#hero" class="back-to-top" id="back-to-top">↑ Top</a>
+    </div>
+  </footer>
+ 
+  <script src="Script/script.js"></script>
+</body>
+</html>
