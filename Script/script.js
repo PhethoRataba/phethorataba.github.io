@@ -261,9 +261,8 @@ $(document).ready(function () {
 
     if (!valid) return;
 
-    // Build mailto: link with all form data
     const $btn = $('#submit-btn');
-    const cvRequest = $('#attach-cv').is(':checked') ? '\n\n[CV Requested: Yes]' : '';
+    const cvRequest = $('#attach-cv').is(':checked') ? 'Yes' : 'No';
     const contactPref = $('input[name="contact-pref"]:checked').val();
 
     const subjectLabel = {
@@ -274,39 +273,46 @@ $(document).ready(function () {
       'other':         'General Enquiry'
     }[subject] || subject;
 
-    const emailBody =
-      'Hi Phetho,\n\n' +
-      message +
-      '\n\n──────────────────\n' +
-      'From: ' + fname + ' ' + lname + '\n' +
-      'Email: ' + email + '\n' +
-      'Subject: ' + subjectLabel + '\n' +
-      'Preferred contact: ' + contactPref +
-      cvRequest;
+    // Show loading state
+    $btn.addClass('loading').find('.btn-text').text('Sending…');
+    $btn.find('.btn-icon').text('⏳');
 
-    const mailtoLink =
-      'mailto:phethorataba44@gmail.com' +
-      '?subject=' + encodeURIComponent('[Portfolio] ' + subjectLabel + ' – ' + fname + ' ' + lname) +
-      '&body='    + encodeURIComponent(emailBody);
+    // Submit to Formspree via AJAX
+    $.ajax({
+      url: 'https://formspree.io/f/xeedodnb',
+      method: 'POST',
+      dataType: 'json',
+      data: {
+        name:             fname + ' ' + lname,
+        email:            email,
+        subject:          '[Portfolio] ' + subjectLabel + ' — ' + fname + ' ' + lname,
+        message:          message,
+        topic:            subjectLabel,
+        preferred_contact: contactPref,
+        cv_requested:     cvRequest
+      },
+      success: function () {
+        $btn.removeClass('loading').find('.btn-text').text('Sent!');
+        $btn.find('.btn-icon').text('✓');
+        $('#form-success').addClass('visible');
+        $('#contact-form')[0].reset();
 
-    // Brief button feedback, then open email client
-    $btn.addClass('loading').find('.btn-text').text('Opening email…');
-    $btn.find('.btn-icon').text('✉');
+        setTimeout(function () {
+          $btn.find('.btn-text').text('Send Message');
+          $btn.find('.btn-icon').text('→');
+          $('#form-success').removeClass('visible');
+        }, 5000);
+      },
+      error: function () {
+        $btn.removeClass('loading').find('.btn-text').text('Failed — try again');
+        $btn.find('.btn-icon').text('✕');
 
-    setTimeout(function () {
-      window.location.href = mailtoLink;
-
-      $btn.removeClass('loading').find('.btn-text').text('Opened!');
-      $btn.find('.btn-icon').text('✓');
-      $('#form-success').addClass('visible');
-      $('#contact-form')[0].reset();
-
-      setTimeout(function () {
-        $btn.find('.btn-text').text('Send Message');
-        $btn.find('.btn-icon').text('→');
-        $('#form-success').removeClass('visible');
-      }, 5000);
-    }, 600);
+        setTimeout(function () {
+          $btn.find('.btn-text').text('Send Message');
+          $btn.find('.btn-icon').text('→');
+        }, 4000);
+      }
+    });
   });
 
 
